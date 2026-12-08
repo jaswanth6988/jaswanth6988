@@ -63,10 +63,12 @@ Browser-based code editing and execution tooling.
 
 | Domain | Technologies |
 |---|---|
-| Languages | <img src="https://skillicons.dev/icons?i=rust,cpp,python,cs,ts,js,java" alt="Rust C++ Python C sharp TypeScript JavaScript Java"/> |
-| Application | <img src="https://skillicons.dev/icons?i=react,fastapi,dotnet,nodejs" alt="React FastAPI dotnet Node"/> |
-| Data | <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite" alt="PostgreSQL MongoDB SQLite"/> |
-| Infrastructure | <img src="https://skillicons.dev/icons?i=linux,docker,azure,git,github,githubactions" alt="Linux Docker Azure Git GitHub Actions"/> |
+| Languages | <img src="https://skillicons.dev/icons?i=rust,cpp,python,cs,ts,js,html,css" alt="Languages"/> <img alt="SQL" src="https://img.shields.io/badge/SQL-475569?style=flat-square&logo=postgresql&logoColor=white"/> |
+| Backend & web | <img src="https://skillicons.dev/icons?i=react,nextjs,dotnet,nodejs,express,fastapi" alt="Backend & web"/>  |
+| Data & cloud | <img src="https://skillicons.dev/icons?i=postgres,mongodb,azure" alt="Data & cloud"/> <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/> <img alt="Microsoft Fabric" src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=flat-square&logo=microsoft&logoColor=white"/> |
+| AI & data engineering | <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-635BFF?style=flat-square&logo=langchain&logoColor=white"/> <img alt="LLMs" src="https://img.shields.io/badge/LLMs-6941C6?style=flat-square&logo=&logoColor=white"/> <img alt="RAG" src="https://img.shields.io/badge/RAG-6941C6?style=flat-square&logo=&logoColor=white"/> <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic%20AI-6941C6?style=flat-square&logo=&logoColor=white"/> <img alt="NLP" src="https://img.shields.io/badge/NLP-6941C6?style=flat-square&logo=&logoColor=white"/> <img alt="Vector embeddings" src="https://img.shields.io/badge/Vector%20embeddings-6941C6?style=flat-square&logo=&logoColor=white"/> <img alt="Document intelligence" src="https://img.shields.io/badge/Document%20intelligence-6941C6?style=flat-square&logo=&logoColor=white"/> |
+| DevOps | <img src="https://skillicons.dev/icons?i=linux,docker,terraform,git,github,githubactions" alt="DevOps"/> <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/> <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square&logo=&logoColor=white"/> |
+| Architecture | <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-334155?style=flat-square&logo=&logoColor=white"/> <img alt="Distributed systems" src="https://img.shields.io/badge/Distributed%20systems-334155?style=flat-square&logo=&logoColor=white"/> <img alt="System design" src="https://img.shields.io/badge/System%20design-334155?style=flat-square&logo=&logoColor=white"/> <img alt="Cybersecurity" src="https://img.shields.io/badge/Cybersecurity-334155?style=flat-square&logo=&logoColor=white"/> |
 
 ## 04 / Engineering evidence
 
@@ -80,14 +82,13 @@ Results reported in the project repositories; see their benchmark scripts and me
 
 ## 05 / GitHub telemetry
 
-<p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=jaswanth6988&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaswanth6988&layout=compact&theme=tokyonight&hide_border=true" alt="Public repository language distribution"/>
-</p>
-<p align="center"><img width="75%" src="https://streak-stats.demolab.com?user=jaswanth6988&theme=tokyonight&hide_border=true" alt="Contribution streak"/></p>
+<p align="center"><img src="assets/meteor-orbit.svg" width="100%" alt="Animated meteor orbit across a decorative calendar grid"/></p>
+
+[![Public repositories](https://img.shields.io/badge/Public%20repositories-43-7C3AED?style=for-the-badge&logo=github)](https://github.com/jaswanth6988?tab=repositories) [![Contributions](https://img.shields.io/badge/Contribution%20history-View-0891B2?style=for-the-badge&logo=github)](https://github.com/jaswanth6988?tab=overview)
+
 <p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaswanth6988&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/></p>
 
-<sub>Public activity and language metrics are supplied by external services and may be cached or temporarily unavailable. Views are requests counted by the visitor-counter service, not unique people.</sub>
+<sub>Repository count is a snapshot from December 8, 2026. Meteor grid is decorative; actual contributions appear in GitHub's native calendar below. External badges and activity graph may be cached or unavailable.</sub>
 
 ## 06 / Security lab
 
