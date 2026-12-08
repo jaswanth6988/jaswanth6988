@@ -80,15 +80,13 @@ Results reported in the project repositories; see their benchmark scripts and me
 | [Contextual](https://github.com/jaswanth6988/Contextual-Query-Engine-RAG-) | HNSW query latency: 3.69 ms → 2.20 ms |
 | [OneJob](https://github.com/jaswanth6988/OneJob) | 38/38 unit and workflow tests reported passing |
 
-## 05 / GitHub telemetry
+## 05 / Contribution comet
 
-<p align="center"><img src="assets/meteor-orbit.svg" width="100%" alt="Animated meteor orbit across a decorative calendar grid"/></p>
+<p align="center">
+  <img src="assets/contribution-comet.svg" width="100%" alt="Shooting comet jumping from one real green contribution day to the next; brighter flames for stronger contribution days"/>
+</p>
 
-[![Public repositories](https://img.shields.io/badge/Public%20repositories-43-7C3AED?style=for-the-badge&logo=github)](https://github.com/jaswanth6988?tab=repositories) [![Contributions](https://img.shields.io/badge/Contribution%20history-View-0891B2?style=for-the-badge&logo=github)](https://github.com/jaswanth6988?tab=overview)
-
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jaswanth6988&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/></p>
-
-<sub>Repository count is a snapshot from December 8, 2026. Meteor grid is decorative; actual contributions appear in GitHub's native calendar below. External badges and activity graph may be cached or unavailable.</sub>
+<sub>Each square reflects GitHub's actual contribution calendar. The comet visits days with contributions, and its fire grows stronger at higher-intensity green cells. Regenerated daily by [GitHub Actions](https://github.com/jaswanth6988/jaswanth6988/actions/workflows/contribution-comet.yml). Animation support varies by GitHub renderer and reduced-motion settings.</sub>
 
 ## 06 / Security lab
 
