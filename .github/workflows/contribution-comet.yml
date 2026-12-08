@@ -1,0 +1,47 @@
+name: Generate contribution comet
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate_contribution_comet.py"
+      - ".github/workflows/contribution-comet.yml"
+  schedule:
+    - cron: "18 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-comet
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate comet from real public contribution data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: jaswanth6988
+        run: python scripts/generate_contribution_comet.py
+
+      - name: Commit updated animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-comet.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh contribution comet"
+            git push
+          fi
